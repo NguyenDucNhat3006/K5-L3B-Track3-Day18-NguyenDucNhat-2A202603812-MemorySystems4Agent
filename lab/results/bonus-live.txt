@@ -1,0 +1,5 @@
+Live demo provider=custom model=qwen2.5-0.5b-instruct
+{"agent": "BaselineAgent", "mode": "offline", "recall": 0.0, "prompt_tokens": 14, "provider_prompt_tokens": [null, null], "response": "Mình chưa có thông tin đó trong cuộc trò chuyện này."}
+{"agent": "BaselineAgent", "mode": "live", "recall": 0.0, "prompt_tokens": 76, "provider_prompt_tokens": [37, 39], "response": "Tôi là Qwen, một mô hình ngôn ngữ lớn được tạo ra bởi Alibaba Cloud."}
+{"agent": "AdvancedAgent", "mode": "offline", "recall": 1.0, "prompt_tokens": 24, "provider_prompt_tokens": [null, null], "response": "Tên: Lina Chen"}
+{"agent": "AdvancedAgent", "mode": "live", "recall": 1.0, "prompt_tokens": 150, "provider_prompt_tokens": [62, 88], "response": "Lina Chen"}
